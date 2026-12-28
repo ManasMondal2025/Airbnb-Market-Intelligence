@@ -1,0 +1,18 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local settings
+.vscode/
+.DS_Store
+.env
+
+# Generated artifacts
+/data/
+/database/
+/models/
+/logs/
+/reports/
